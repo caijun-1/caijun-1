@@ -32,12 +32,12 @@ Windows 上克制而完整的 FPS 增效与帧率监测工具——单文件约 
 
 <p align="center">
   <a href="https://github.com/caijun-1/frameforge">
-    <img src="https://raw.githubusercontent.com/caijun-1/frameforge/main/docs/social-preview.zh-CN.png" width="90%" alt="FrameForge v1.6.5" />
+    <img src="https://raw.githubusercontent.com/caijun-1/frameforge/main/docs/social-preview.zh-CN.png" width="90%" alt="FrameForge v1.7.1" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/caijun-1/frameforge/releases/latest">Download Latest (v1.6.5)</a> &nbsp;·&nbsp;
+  <a href="https://github.com/caijun-1/frameforge/releases/latest">Download Latest (v1.7.1)</a> &nbsp;·&nbsp;
   <a href="https://caijun-1.github.io/frameforge/">Interactive HUD Preview</a> &nbsp;·&nbsp;
   <a href="https://github.com/caijun-1/frameforge">Source Code (MIT)</a>
 </p>
